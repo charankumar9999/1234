@@ -1,0 +1,10 @@
+{
+	"folders": [
+		{
+			"path": "web_technology_lab"
+		}
+	],
+	"settings": {
+		"liveServer.settings.port": 5501
+	}
+}
